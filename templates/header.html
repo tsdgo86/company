@@ -1,0 +1,91 @@
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 bg-gradient-to-r from-indigo-600 to-cyan-500 rounded-lg flex items-center justify-center text-white font-bold">TSDGO</div>
+      <div>
+        <h1 class="text-lg font-semibold">TSDGO</h1>
+        <p class="text-xs text-gray-500">Giải pháp công nghệ — Xây dựng chuyển đổi số</p>
+      </div>
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex gap-6 items-center text-base">
+      <a href="#aboutus" class="hover:text-indigo-600">Về chúng tôi</a>
+
+      <!-- Giải pháp 2 cấp -->
+      <div class="relative group">
+        <a href="#" class="flex items-center gap-1 hover:text-indigo-600">
+          Giải pháp
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.06z" clip-rule="evenodd"/>
+          </svg>
+        </a>
+        <ul class="absolute left-0 mt-2 w-44 bg-white border rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-200 z-50">
+          <li><a href="/solution1" class="block px-4 py-2 hover:bg-gray-100">Automation</a></li>
+          <li><a href="/solution2" class="block px-4 py-2 hover:bg-gray-100">AI & Big Data</a></li>
+          <li><a href="/solution3" class="block px-4 py-2 hover:bg-gray-100">Cloud & IoT</a></li>
+        </ul>
+      </div>
+
+      <!-- Dịch vụ 2 cấp -->
+      <div class="relative group">
+        <a href="#" class="flex items-center gap-1 hover:text-indigo-600">
+          Dịch vụ
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.06z" clip-rule="evenodd"/>
+          </svg>
+        </a>
+        <ul class="absolute left-0 mt-2 w-44 bg-white border rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-200 z-50">
+          <li><a href="/service1" class="block px-4 py-2 hover:bg-gray-100">Tư vấn</a></li>
+          <li><a href="/service2" class="block px-4 py-2 hover:bg-gray-100">Triển khai</a></li>
+          <li><a href="/service3" class="block px-4 py-2 hover:bg-gray-100">Gói</a></li>
+        </ul>
+      </div>
+
+      <a href="#contact" class="block px-6 py-3 bg-indigo-600 text-white text-center rounded-b-lg hover:bg-indigo-700">Liên hệ</a>
+
+      <!-- Language toggle -->
+      <button id="langToggle" class="px-3 py-1 border rounded text-sm">EN/VI</button>
+    </nav>
+
+    <!-- Mobile Hamburger -->
+    <div class="md:hidden">
+      <button id="mobileMenuBtn" class="text-gray-600">
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+    <a href="aboutus.html" class="block px-4 py-2 hover:bg-gray-100">Về chúng tôi</a>
+
+    <!-- Giải pháp mobile -->
+    <div>
+      <button class="w-full text-left px-4 py-2 flex justify-between items-center hover:bg-gray-100 toggle-submenu">
+        Giải pháp
+        <span>▾</span>
+      </button>
+      <ul class="hidden pl-4">
+        <li><a href="/solution1" class="block px-4 py-2 hover:bg-gray-100">Automation</a></li>
+        <li><a href="/solution2" class="block px-4 py-2 hover:bg-gray-100">AI & Big Data</a></li>
+        <li><a href="/solution3" class="block px-4 py-2 hover:bg-gray-100">Cloud & IoT</a></li>
+      </ul>
+    </div>
+
+    <!-- Dịch vụ mobile -->
+    <div>
+      <button class="w-full text-left px-4 py-2 flex justify-between items-center hover:bg-gray-100 toggle-submenu">
+        Dịch vụ
+        <span>▾</span>
+      </button>
+      <ul class="hidden pl-4">
+        <li><a href="/service1" class="block px-4 py-2 hover:bg-gray-100">Tư vấn</a></li>
+        <li><a href="/service2" class="block px-4 py-2 hover:bg-gray-100">Triển khai</a></li>
+        <li><a href="/service3" class="block px-4 py-2 hover:bg-gray-100">Gói</a></li>
+      </ul>
+    </div>
+
+     <a href="#contact" class="block px-6 py-3 bg-indigo-600 text-white text-center rounded-b-lg hover:bg-indigo-700">Liên hệ</a>
+  </div>
+</header>
