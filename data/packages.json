@@ -1,0 +1,74 @@
+{
+  "packages": [
+    {
+      "title": "GÓI 1 – AI DIGITAL STARTER (20 – 40 triệu/dự án)",
+      "Description": "Phù hợp doanh nghiệp nhỏ, chi phí thấp nhưng tập trung vào sản phẩm có thể “triển khai nhanh”.",
+      "Include": [
+        "AI Chatbot chăm sóc khách hàng (dùng nền tảng LLM + training nhẹ)",
+        "Automation marketing cơ bản (email, Zalo OA, workflow)",
+        "Website/landing page AI",
+        "Bộ báo cáo kinh doanh tự động (từ Google Sheet / CRM đơn giản)",
+        "Basic RPA (1–2 quy trình đơn giản)",
+        "Gói dịch vụ tháng: 3.5 – 6 triệu/tháng → update bot, tối ưu workflow, support"
+      ],
+      "Price": "20 – 40 triệu/dự án"
+    },
+    {
+      "title": "GÓI 2 – AI BUSINESS GROWTH (60 – 120 triệu/dự án)",
+      "Description": "Phù hợp công ty đang muốn nâng cấp hệ thống, tinh gọn vận hành.",
+      "Include": [
+        "AI Chatbot nâng cao (fine-tune tài liệu nội bộ, trả lời nghiệp vụ)",
+        "Xây dựng 4–10 automation workflow (kế toán – kinh doanh – kho)",
+        "RPA mức trung bình (3–8 quy trình lặp lại)",
+        "Dashboard AI phân tích dữ liệu",
+        "Module AI viết báo cáo tự động (GPT automation)",
+        "Xây dựng 4–10 automation workflow (kế toán – kinh doanh – kho)",
+        "Gói dịch vụ tháng: 8 – 15 triệu/tháng → bảo trì, cải tiến, tối ưu quy trình, training nhân viên"
+      ],
+      "Price": "60 – 120 triệu/dự án"
+    },
+    {
+      "title": "GÓI 3 – AI ENTERPRISE AUTOMATION (180 – 350 triệu/dự án)",
+      "Description": "Giải pháp toàn diện cho SME lớn hoặc doanh nghiệp tăng trưởng mạnh.",
+      "Include": [
+        "Hệ thống AI Assistant nội bộ đa chức năng",
+        "Workflow automation cho toàn bộ phòng ban",
+        "RPA nâng cao (tích hợp ERP/kế toán, 8–20 quy trình)",
+        "Hệ thống phân tích dữ liệu AI (prediction, anomaly detection)",
+        "AI OCR (đọc hóa đơn, phiếu nhập, chứng từ)",
+        "Triển khai các module AI tùy chỉnh theo đặc thù ngành",
+        "Kết hợp IoT/robotics nếu cần",
+        "Gói dịch vụ tháng: 15 – 30 triệu/tháng → vận hành hệ thống, tối ưu AI, nâng cấp mô hình theo thời gian"
+      ],
+      "Price": "180 – 350 triệu/dự án"
+    },
+    {
+      "title": "GÓI 4 – AI CLOUD ROBOTICS (100 – 500 triệu tuỳ mô-đun)",
+      "Description": "Dành cho SME sản xuất, F&B, logistics.",
+      "Include": [
+        "Triển khai robot cánh tay / robot AGV / robot phục vụ",
+        "Camera AI (kiểm tra lỗi, đếm hàng, theo dõi quy trình)",
+        "Tự động hóa máy móc bằng IoT + AI",
+        "Kết nối cloud quản lý từ xa",
+        "Tùy chỉnh giải pháp theo dây chuyền",
+        "Camera AI (kiểm tra lỗi, đếm hàng, theo dõi quy trình)",
+        "Gói thuê bao tháng: 10 – 40 triệu/tháng"
+      ],
+      "Price": "100 – 500 triệu tuỳ mô-đun"
+    },
+    {
+      "title": "GÓI 5 – RETAINER TSDGO AI TEAM (25 – 80 triệu/tháng)",
+      "Description": "Tạo dòng tiền ổn định, bán năng lực đội ngũ theo tháng. Đây là gói giúp công ty sống khỏe.",
+      "Include": [
+        "1–3 dev + AI engineer part-time",
+        "30–120 giờ dev/automation/tháng",
+        "Ưu tiên xử lý yêu cầu",
+        "Bảo trì hệ thống",
+        "Tối ưu AI định kỳ",
+        "Training nội bộ",
+        "Có thể bán dưới dạng “thuê CTO ảo” hoặc “thuê đội AI”"
+      ],
+      "Price": "25 – 80 triệu/tháng"
+    }
+  ]
+}

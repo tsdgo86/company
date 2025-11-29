@@ -1,0 +1,5 @@
+/* Giữ submenu khi hover cả button và submenu */
+.group:hover > ul {
+  opacity: 1;
+  visibility: visible;
+}
